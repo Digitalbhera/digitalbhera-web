@@ -1,0 +1,12 @@
+name = "digitalbhera-web"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "digitalbhera-db"
+database_id = "36a5f16e-049f-41eb-a97d-13295e37a178"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "digitalbhera-media"
